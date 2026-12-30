@@ -1,25 +1,25 @@
-# Daily Public Digest — 2026-12-29
+# Daily Public Digest — 2026-12-30
 
-_Updated: 2026-12-29 10:51 IST_
+_Updated: 2026-12-30 15:11 IST_
 
 ## Top Tech Stories (Hacker News)
-- [Not One Case: How Every Single "Rogue AI" Incident Was Prompted to Go Rogue](https://emeraldbook.org/news/dec-2526-2/) (78 points)
-- [Removing a fraud prevention test from Claude](https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude) (234 points)
-- [Humane](https://www.yanirnulman.com/humane) (119 points)
-- [Claymation with Three.js](https://github.com/fournarin/claymation) (736 points)
-- [What will enter the public domain in 2027?](https://publicdomainreview.org/features/entering-the-public-domain/2027/) (379 points)
+- [Ask HN: Is requiring Full Disk Access for a coding test normal now?](https://news.ycombinator.com/item?id=51090202) (186 points)
+- [Surging electricity investment is transforming life in the global south](https://economist.com/business/2026/12/29/surging-electricity-investment-is-transforming-life-in-the-global-south) (51 points)
+- [A 26-year-old glibc bug that gives you root without a password](https://wakefield.co/research/glibc-local-privilege-escalation) (1118 points)
+- [A fast, formally verified, and trustworthy Wasm compiler](https://arxiv.org/abs/2612.42643) (34 points)
+- [Beating Neural Nets with Code](https://trinkle23897.github.io/beating-neural-nets/) (95 points)
 
 ## Rising Open-Source Projects (Past 7 Days)
-- [fursonek/smooth](https://github.com/fursonek/smooth) (⭐ 10945) — A bar, home panel, Start and window switcher for Windows 11, written in Rust
-- [yetone/alma](https://github.com/yetone/alma) (⭐ 7794) — AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android
-- [anomalyco/bloodshot](https://github.com/anomalyco/bloodshot) (⭐ 6114) — A code-first film studio written in Blood
-- [context-dot-dev/blood-browser](https://github.com/context-dot-dev/blood-browser) (⭐ 4400) — A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file
-- [User-fpj/-NSFW-AI-Image-Video-Generator](https://github.com/User-fpj/-NSFW-AI-Image-Video-Generator) (⭐ 2892) —  2026 reviews and comparisons of AI companions, NSFW chat, and AI image and AI video generator platforms. Explore features, pricing, output quality, privacy controls, and limitations to find the right service. Full guides: https://aicompaniondesk.com/
+- [fursonek/smooth](https://github.com/fursonek/smooth) (⭐ 12598) — A bar, home panel, Start and window switcher for Windows 11, written in Rust
+- [yetone/alma](https://github.com/yetone/alma) (⭐ 8180) — AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android
+- [anomalyco/bloodshot](https://github.com/anomalyco/bloodshot) (⭐ 7219) — A code-first film studio written in Blood
+- [context-dot-dev/blood-browser](https://github.com/context-dot-dev/blood-browser) (⭐ 5165) — A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file
+- [LiteLoaderCC/LiteloaderCC](https://github.com/LiteLoaderCC/LiteloaderCC) (⭐ 3240) — 轻量简洁的Claude Code桌面端插件框架，内置反检测插件。Fuck Claude! (╬▔皿▔)╯
 
 ## On This Day in History (Wikipedia)
-- **2024:** Jeju Air Flight 2216 crashed at Muan International Airport while attempting to perform a belly-landing after losing engine thrust to a flock of Baikal teal.
-- **1975:** Planted by unknown perpetrators, a bomb exploded (aftermath pictured) at LaGuardia Airport in New York City, killing 11 people and seriously injuring 74 others.
-- **1959:** American physicist Richard Feynman gave a speech entitled "There's Plenty of Room at the Bottom" at Caltech, anticipating the field of nanotechnology.
+- **2013:** Supporters of Congolese religious leader Paul-Joseph Mukungubila carried out a series of attacks on television studios, the airport and a military base in Kinshasa.
+- **2009:** Due to a rupture of the Lanzhou–Zhengzhou–Changsha pipeline in Shaanxi, China, caused approximately 150,000 l (40,000 US gal) of diesel oil flowed down the Wei River before finally reaching the Yellow River six days later.
+- **2009:** Pro-government counter-demonstrators held rallies (pictured) in several Iranian cities in response to recent anti-government protests on the holy day of Ashura.
 
 ---
 Browse past entries in the [`archive/`](./archive) folder.
