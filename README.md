@@ -1,25 +1,25 @@
-# Daily Public Digest — 2026-12-31
+# Daily Public Digest — 2027-01-01
 
-_Updated: 2026-12-31 15:12 IST_
+_Updated: 2027-01-01 15:28 IST_
 
 ## Top Tech Stories (Hacker News)
-- [Cryptographic Algorithm Transitions](https://csrc.nist.gov/projects/crypto-transitions) (584 points)
-- [Ladybird is now available for Windows](https://ladybird.org/posts/windows-alpha/) (1143 points)
-- [WhatsApp's metadata collection undermines end-to-end encryption](https://symbolic.software/blog/2026-12-30-whatsapp/) (182 points)
-- [Claude Sift Beacon Evidence](https://github.com/DavidBellamy/claude-sift-beacon-evidence) (16 points)
-- [Computer, Please](https://computerplease.dev/) (203 points)
+- [Codex Desktop sends raw Git diffs to analytics with analytics disabled](https://github.com/openai/codex/issues/71902) (242 points)
+- [The Last Shelf – A Project to Decentralize Anna's Archive](https://thelastshelf.org/) (495 points)
+- [Dow dumped record amount of likely cancer-causing toxin into Mississippi River](https://floodlightnews.org/dow-dioxane-mississippi-river-louisiana/) (155 points)
+- [River-1-Base: 2.66T-parameter open-weight model](https://river.ai/river-1-base) (856 points)
+- [A toy phone sold on Amazon had a hidden program in it to check in and send texts](https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home) (41 points)
 
 ## Rising Open-Source Projects (Past 7 Days)
-- [fursonek/smooth](https://github.com/fursonek/smooth) (⭐ 13730) — A bar, home panel, Start and window switcher for Windows 11, written in Rust
-- [yetone/alma](https://github.com/yetone/alma) (⭐ 8389) — AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android
-- [anomalyco/bloodshot](https://github.com/anomalyco/bloodshot) (⭐ 7997) — A code-first film studio written in Blood
-- [context-dot-dev/blood-browser](https://github.com/context-dot-dev/blood-browser) (⭐ 5685) — A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file
-- [zhinea/tinydroid](https://github.com/zhinea/tinydroid) (⭐ 4030) — An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual machine, on Windows, Linux and in the browser.
+- [anomalyco/bloodshot](https://github.com/anomalyco/bloodshot) (⭐ 8657) — A code-first film studio written in Blood
+- [context-dot-dev/blood-browser](https://github.com/context-dot-dev/blood-browser) (⭐ 6048) — A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file
+- [zhinea/tinydroid](https://github.com/zhinea/tinydroid) (⭐ 4735) — An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual machine, on Windows, Linux and in the browser.
+- [everettjf/PocketNT](https://github.com/everettjf/PocketNT) (⭐ 4733) — Run Windows programs on Android without a virtual machine: ARM64 natively, x64 and 32-bit x86 with Windows' own translator. A user-mode NT kernel.
+- [DeadInternetStudios/wet-pixels](https://github.com/DeadInternetStudios/wet-pixels) (⭐ 4450) — Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any game engine, with real-time 3D lighting and weather in Godot.
 
 ## On This Day in History (Wikipedia)
-- **2006:** War in Somalia: Transitional Federal Government forces attacked the last stronghold of the Islamic Courts Union in the town of Jilib.
-- **1999:** Russian prime minister Vladimir Putin became acting president upon President Boris Yeltsin's unexpected resignation.
-- **1998:** The European Exchange Rate Mechanism froze the exchange rates of the legacy currencies in the eurozone, establishing the value of the euro.
+- **2019:** The NASA space probe New Horizons flew by the trans-Neptunian object Arrokoth, making it the farthest object visited by a spacecraft.
+- **2017:** An attack on a nightclub in Istanbul, Turkey, during New Year's celebrations, killed 39 people and injured 79 others.
+- **2011:** A suicide bombing took place outside a Coptic Orthodox Church in Alexandria, Egypt, following a New Year service, killing 23 people.
 
 ---
 Browse past entries in the [`archive/`](./archive) folder.
