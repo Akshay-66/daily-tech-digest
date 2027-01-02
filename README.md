@@ -1,25 +1,25 @@
-# Daily Public Digest — 2027-01-01
+# Daily Public Digest — 2027-01-02
 
-_Updated: 2027-01-01 15:28 IST_
+_Updated: 2027-01-02 14:57 IST_
 
 ## Top Tech Stories (Hacker News)
-- [Codex Desktop sends raw Git diffs to analytics with analytics disabled](https://github.com/openai/codex/issues/71902) (242 points)
-- [The Last Shelf – A Project to Decentralize Anna's Archive](https://thelastshelf.org/) (495 points)
-- [Dow dumped record amount of likely cancer-causing toxin into Mississippi River](https://floodlightnews.org/dow-dioxane-mississippi-river-louisiana/) (155 points)
-- [River-1-Base: 2.66T-parameter open-weight model](https://river.ai/river-1-base) (856 points)
-- [A toy phone sold on Amazon had a hidden program in it to check in and send texts](https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home) (41 points)
+- [Stewart Brand has died](https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html) (491 points)
+- [Blood language: More sweat and tears than proper benchmarking](https://gist.github.com/fschutt/f5004ca49686f72116dcb2ee999c2fb1) (141 points)
+- [StarCraft Ghost Full Game Restored (Mostly)](https://ghost.hack.build) (166 points)
+- [Ask HN: What tools are you using to avoid AI lock in?](https://news.ycombinator.com/item?id=51147014) (530 points)
+- [3D printing: How we print our own server parts](https://www.hetzner.com/blog/3-d-printing-how-we-print-our-own-server-parts/) (111 points)
 
 ## Rising Open-Source Projects (Past 7 Days)
-- [anomalyco/bloodshot](https://github.com/anomalyco/bloodshot) (⭐ 8657) — A code-first film studio written in Blood
-- [context-dot-dev/blood-browser](https://github.com/context-dot-dev/blood-browser) (⭐ 6048) — A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file
-- [zhinea/tinydroid](https://github.com/zhinea/tinydroid) (⭐ 4735) — An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual machine, on Windows, Linux and in the browser.
-- [everettjf/PocketNT](https://github.com/everettjf/PocketNT) (⭐ 4733) — Run Windows programs on Android without a virtual machine: ARM64 natively, x64 and 32-bit x86 with Windows' own translator. A user-mode NT kernel.
-- [DeadInternetStudios/wet-pixels](https://github.com/DeadInternetStudios/wet-pixels) (⭐ 4450) — Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any game engine, with real-time 3D lighting and weather in Godot.
+- [zhinea/tinydroid](https://github.com/zhinea/tinydroid) (⭐ 5769) — An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual machine, on Windows, Linux and in the browser.
+- [DeadInternetStudios/wet-pixels](https://github.com/DeadInternetStudios/wet-pixels) (⭐ 5671) — Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any game engine, with real-time 3D lighting and weather in Godot.
+- [everettjf/PocketNT](https://github.com/everettjf/PocketNT) (⭐ 5586) — Run Windows programs on Android without a virtual machine: ARM64 natively, x64 and 32-bit x86 with Windows' own translator. A user-mode NT kernel.
+- [NarYuki/Droidmony](https://github.com/NarYuki/Droidmony) (⭐ 3738) — HarmonyOS as an ordinary app on arm64 Android phones: no VM, no root
+- [constantterm/gln](https://github.com/constantterm/gln) (⭐ 3165) — No description
 
 ## On This Day in History (Wikipedia)
-- **2019:** The NASA space probe New Horizons flew by the trans-Neptunian object Arrokoth, making it the farthest object visited by a spacecraft.
-- **2017:** An attack on a nightclub in Istanbul, Turkey, during New Year's celebrations, killed 39 people and injured 79 others.
-- **2011:** A suicide bombing took place outside a Coptic Orthodox Church in Alexandria, Egypt, following a New Year service, killing 23 people.
+- **2022:** Protests and civil unrest broke out in Kazakhstan over the surging price of liquefied petroleum gas, leading to 238 deaths and thousands of injuries across the country in the ensuing days.
+- **2016:** Nimr al-Nimr, a prominent Shia cleric in Saudi Arabia, was executed by the Saudi government along with 46 other people.
+- **2009:** Sri Lankan civil war: The Sri Lankan army captured the town of Kilinochchi from the Liberation Tigers of Tamil Eelam, concluding the Battle of Kilinochchi.
 
 ---
 Browse past entries in the [`archive/`](./archive) folder.
